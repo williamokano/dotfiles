@@ -2,3 +2,5 @@
 
 # IntelliJ folder
 .idea
+
+**/.claude/settings.local.json

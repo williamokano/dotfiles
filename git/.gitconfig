@@ -11,7 +11,9 @@
 	lol = log --graph --pretty=format:'%Cred%h%Creset -%C(yellow)%d%Creset %s %Cgreen(%cr) %C(bold blue)<%an>%Creset' --abbrev-commit
 [init]
 	defaultBranch = main
-[includeIf "gitdir:~/Workspace/"]
+[includeIf "gitdir/i:~/Workspace/"]
 	path = ~/.gitconfig-work
-[includeIf "gitdir:~/Personal/"]
+[includeIf "gitdir/i:~/Personal/"]
 	path = ~/.gitconfig-personal
+[url "git@github.com:"]
+	insteadOf = https://github.com/

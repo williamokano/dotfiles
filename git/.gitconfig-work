@@ -3,6 +3,13 @@
 [user]
 	name = William Okano
 	email = william.okano@qonto.com
+	signingkey = 1AD72A3A86AD7115
 
 [core]
 	sshCommand = "ssh -i ~/.ssh/id_ed25519 -o IdentitiesOnly=yes"
+[gpg]
+	program = /opt/homebrew/bin/gpg
+[commit]
+	gpgsign = true
+[tag]
+	gpgsign = true
